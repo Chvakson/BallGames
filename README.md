@@ -2,13 +2,19 @@
 
 Набор учебных мини-игр на WinForms с общей библиотекой нарисованных шариков (`BallsGames.Common`).
 
-<!-- ![BallGames](docs/screenshot.png) -->
+## Демо
 
-> 📷 **Скриншоты / гифки:** отдельных картинок в репо нет (графика рисуется GDI+). Снимите 1–2 игры и положите, например:
-> - `docs/catch-balls.png`
-> - `docs/firework.gif`
-> - `docs/angry-birds.png`  
-> Затем раскомментируйте/добавьте `![](...)` ниже.
+| CatchBalls | Firework |
+| :---: | :---: |
+| ![CatchBalls](docs/catch-balls.gif) | ![Firework](docs/firework.gif) |
+
+| Fruit Ninja | Angry Birds |
+| :---: | :---: |
+| ![Fruit Ninja](docs/fruit-ninja.gif) | ![Angry Birds](docs/angry-birds.gif) |
+
+| Pool Balls | BallGames |
+| :---: | :---: |
+| ![Pool Balls](docs/pool-balls.gif) | ![BallGames](docs/ball-games.gif) |
 
 ## Мини-игры
 
